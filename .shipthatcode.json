@@ -1,0 +1,38 @@
+{
+  "course": "scala-advanced",
+  "language": "scala",
+  "language_id": 81,
+  "entrypoint": "main.scala",
+  "version": 1,
+  "content_hash": "399a67be2603d8e5",
+  "lessons": [
+    {
+      "slug": "variance",
+      "tests_hash": "707cbeff909b"
+    },
+    {
+      "slug": "higher-kinded-types",
+      "tests_hash": "0f0bc67c7a90"
+    },
+    {
+      "slug": "partial-lazy",
+      "tests_hash": "37223329a47b"
+    },
+    {
+      "slug": "futures",
+      "tests_hash": "aa90576195c5"
+    },
+    {
+      "slug": "adts",
+      "tests_hash": "068997313c4c"
+    },
+    {
+      "slug": "monads",
+      "tests_hash": "5c4246279337"
+    },
+    {
+      "slug": "implicits-deep",
+      "tests_hash": "18ec72ccea38"
+    }
+  ]
+}
